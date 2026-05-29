@@ -675,6 +675,215 @@ img { max-width: 100%; display: block; }
 }
 .prose .info-box p { margin-bottom: 0; color: var(--primary-dark); }
 
+/* ===== Approach Cards ===== */
+.approach-grid { display: grid; gap: 20px; margin: 24px 0; }
+
+.approach-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+
+.approach-card h4 { color: var(--primary); margin-bottom: 10px; font-size: 1.05rem; }
+
+.approach-tag {
+  display: inline-block;
+  background: var(--primary-light);
+  color: var(--primary);
+  padding: 2px 10px;
+  border-radius: 100px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  margin-bottom: 10px;
+}
+
+.approach-card p { color: var(--text-muted); font-size: 0.94rem; line-height: 1.7; margin: 0; }
+
+/* ===== Implant Cards ===== */
+.implant-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  margin: 24px 0;
+}
+
+.implant-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+
+.implant-card h4 { color: var(--text); margin-bottom: 10px; font-size: 1rem; }
+.implant-card p { color: var(--text-muted); font-size: 0.93rem; line-height: 1.7; margin-bottom: 0; }
+
+.implant-card .ideal-for {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  font-size: 0.84rem;
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* ===== Warning / Danger Boxes ===== */
+.warn-box {
+  background: #fff8e6;
+  border-left: 4px solid #e6a817;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  padding: 20px 24px;
+  margin: 28px 0;
+}
+.warn-box p { margin-bottom: 0; color: #6b4c00; }
+
+.danger-box {
+  background: #fff0f0;
+  border-left: 4px solid #dc3545;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  padding: 20px 24px;
+  margin: 28px 0;
+}
+.danger-box p { margin-bottom: 0; color: #7a1a1a; }
+
+/* ===== Rehab Phase Cards ===== */
+.phase-grid { display: grid; gap: 20px; margin: 24px 0; }
+
+.phase-card {
+  display: flex;
+  gap: 20px;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+
+.phase-marker {
+  flex-shrink: 0;
+  background: var(--primary);
+  color: white;
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-align: center;
+  min-width: 88px;
+  height: fit-content;
+  line-height: 1.4;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.phase-card h4 { color: var(--text); margin-bottom: 8px; font-size: 1rem; }
+.phase-card ul { color: var(--text-muted); padding-left: 20px; font-size: 0.93rem; margin: 0; }
+.phase-card ul li { margin-bottom: 5px; line-height: 1.6; }
+
+/* ===== Red Flag List ===== */
+.red-flag-list { list-style: none; margin: 16px 0; padding: 0; }
+
+.red-flag-list li {
+  padding: 11px 14px 11px 42px;
+  position: relative;
+  background: white;
+  border: 1px solid #fcd0d0;
+  border-radius: var(--radius-sm);
+  margin-bottom: 8px;
+  color: var(--text);
+  font-size: 0.93rem;
+  line-height: 1.5;
+}
+
+.red-flag-list li::before {
+  content: "⚠";
+  position: absolute;
+  left: 13px;
+  color: #dc3545;
+  font-size: 1rem;
+}
+
+/* ===== Home Safety Grid ===== */
+.safety-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+  margin: 24px 0;
+}
+
+.safety-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 16px;
+}
+
+.safety-check {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  background: var(--primary-light);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.safety-item p { color: var(--text-muted); font-size: 0.9rem; margin: 0; line-height: 1.5; }
+
+/* ===== Topic Cards (Homepage) ===== */
+.topic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.topic-card {
+  background: white;
+  border-radius: var(--radius);
+  padding: 28px 24px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  transition: transform 0.2s, box-shadow 0.2s;
+  text-decoration: none;
+  display: block;
+  color: inherit;
+}
+
+.topic-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); color: inherit; }
+.topic-icon { font-size: 2.2rem; margin-bottom: 16px; }
+.topic-card h3 { font-size: 1.1rem; margin-bottom: 10px; color: var(--text); }
+.topic-card p { color: var(--text-muted); font-size: 0.9rem; line-height: 1.6; margin-bottom: 16px; }
+.topic-link { font-size: 0.88rem; font-weight: 600; color: var(--primary); }
+
+/* ===== Complication Risk Cards ===== */
+.risk-grid { display: grid; gap: 20px; margin: 24px 0; }
+
+.risk-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow);
+  border-left: 4px solid var(--primary);
+}
+
+.risk-card h4 { color: var(--text); margin-bottom: 8px; font-size: 1.05rem; }
+.risk-stat { font-size: 0.82rem; font-weight: 700; color: var(--accent); margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.4px; }
+.risk-card p { color: var(--text-muted); font-size: 0.93rem; line-height: 1.7; margin: 0; }
+
+/* ===== Nav active link ===== */
+.nav-links a.active { background: var(--primary-light); color: var(--primary); }
+
 /* ===== Responsive ===== */
 @media (max-width: 900px) {
   .hero-inner { grid-template-columns: 1fr; gap: 40px; }
